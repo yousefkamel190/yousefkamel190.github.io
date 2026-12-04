@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yousef Mostafa Kamel - CV</title>
+<style>
+  /* Colors live here so they are easy to change */
+  :root {
+    --bg: #0b1016;
+    --panel: #121a24;
+    --line: #223041;
+    --text: #d6e2ee;
+    --muted: #8a9bad;
+    --accent: #3ddc97;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    padding: 30px 16px;
+  }
+  .page { max-width: 900px; margin: 0 auto; }
+  .mono { font-family: Consolas, "Courier New", monospace; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* Terminal-style window around the header */
+  .terminal { border: 1px solid var(--line); border-radius: 10px; background: var(--panel); overflow: hidden; margin-bottom: 24px; }
+  .terminal-bar { background: #0e151d; padding: 8px 14px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; }
+  .d1 { background: #ff5f57; } .d2 { background: #febc2e; } .d3 { background: #28c840; }
+  .terminal-body { padding: 24px 28px; }
+  .prompt { color: var(--accent); font-size: 14px; margin-bottom: 6px; }
+  h1 { font-size: 36px; letter-spacing: 0.5px; }
+  .role { color: var(--accent); font-size: 17px; margin-top: 4px; }
+  .contact { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 14px; color: var(--muted); }
+  .contact b { color: var(--text); font-weight: 600; }
+
+  /* Two columns: left is narrow, right is wide */
+  .grid { display: grid; grid-template-columns: 1fr 2fr; gap: 24px; }
+  @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; margin-bottom: 24px; }
+  h2 { font-size: 15px; color: var(--accent); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 12px; font-family: Consolas, "Courier New", monospace; }
+  h2::before { content: "> "; }
+  h3 { font-size: 16px; }
+  .sub { color: var(--muted); font-size: 14px; }
+  ul { padding-left: 18px; }
+  li { margin-bottom: 4px; }
+
+  /* Skill "tags" */
+  .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+  .tag { border: 1px solid var(--accent); color: var(--accent); border-radius: 4px; padding: 1px 9px; font-size: 13px; font-family: Consolas, "Courier New", monospace; }
+
+  .item { margin-bottom: 14px; }
+  .item:last-child { margin-bottom: 0; }
+  .note { color: var(--muted); font-size: 13px; margin-top: 8px; }
+
+  footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 8px; }
+
+  /* Print version: white background, black text, saves ink */
+  @media print {
+    body { background: #fff; color: #000; padding: 0; }
+    .terminal, .card { background: #fff; border-color: #999; }
+    .terminal-bar { display: none; }
+    .role, h2, .prompt, a { color: #0a5c3a; }
+    .sub, .contact, .note, footer { color: #333; }
+    .contact b { color: #000; }
+    .tag { border-color: #0a5c3a; color: #0a5c3a; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER: name, role and contact details -->
+  <div class="terminal">
+    <div class="terminal-bar mono"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span> yousef@kali:~$ cat cv.html</div>
+    <div class="terminal-body">
+      <div class="prompt mono">$ whoami</div>
+      <h1>Yousef Mostafa Kamel</h1>
+      <div class="role mono">Cybersecurity Student | CCNA | Aspiring Penetration Tester</div>
+      <div class="contact">
+        <span><b>Email:</b> <a href="mailto:yousefkamel40@gmail.com">yousefkamel40@gmail.com</a></span>
+        <span><b>Phone:</b> +20 102 078 7142</span>
+        <span><b>Location:</b> Tanta, Egypt</span>
+        <span><b>Student ID:</b> 235430</span>
+        <!-- OPTIONAL: if you have a GitHub profile, uncomment the next line and put your username in -->
+        <!-- <span><b>GitHub:</b> <a href="https://github.com/YOUR-USERNAME">github.com/YOUR-USERNAME</a></span> -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT ME: short summary -->
+  <div class="card">
+    <h2>About</h2>
+    <p>Cybersecurity student at the Egyptian Russian University (ERU) who holds the CCNA certification. I am building my skills in penetration testing through hands-on practice, and I want to grow into a professional pentester. I learn by doing labs, taking notes, and documenting what I find.</p>
+  </div>
+
+  <div class="grid">
+
+    <!-- LEFT COLUMN: education, certification, links -->
+    <div>
+      <div class="card">
+        <h2>Education</h2>
+        <div class="item">
+          <h3>B.Sc. Cybersecurity</h3>
+          <div class="sub">Egyptian Russian University (ERU), Egypt</div>
+          <div class="sub">Currently enrolled</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Certification</h2>
+        <div class="item">
+          <h3>Cisco CCNA</h3>
+          <div class="sub">Networking fundamentals: IP addressing, subnetting, routing and switching</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Practice Platforms</h2>
+        <ul>
+          <li>TryHackMe</li>
+          <li>Hack The Box</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Languages</h2>
+        <ul>
+          <li>Arabic (native)</li>
+          <li>English</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN: skills and projects -->
+    <div>
+      <div class="card">
+        <h2>Technical Skills</h2>
+        <div class="item">
+          <h3>Foundations</h3>
+          <div class="tags" style="margin-top:6px">
+            <span class="tag">Linux</span><span class="tag">Python</span><span class="tag">Networking</span>
+          </div>
+        </div>
+        <div class="item">
+          <h3>Offensive security (learning)</h3>
+          <div class="tags" style="margin-top:6px">
+            <span class="tag">SQL Injection</span><span class="tag">XSS</span><span class="tag">SSRF</span><span class="tag">Active Directory basics</span>
+          </div>
+        </div>
+        <div class="item">
+          <h3>Tools</h3>
+          <div class="tags" style="margin-top:6px">
+            <span class="tag">Kali Linux</span><span class="tag">nmap</span><span class="tag">Burp Suite</span><span class="tag">Metasploit</span><span class="tag">Wireshark</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECTS: add real projects only -->
+      <div class="card">
+        <h2>Projects</h2>
+        <div class="item">
+          <h3>Penetration testing lab practice</h3>
+          <div class="sub">Lab write-ups and notes from TryHackMe and Hack The Box</div>
+          <ul style="margin-top:6px">
+            <li>Documenting how I find and exploit common web vulnerabilities in lab environments.</li>
+            <li>Writing short notes for each lab so the work can be reviewed and repeated.</li>
+          </ul>
+          <!-- EDIT: change this link to your real repository name -->
+          <!-- OPTIONAL: once you publish write-ups on GitHub, uncomment and edit the line below -->
+          <!-- <div class="note mono">Repo: <a href="https://github.com/YOUR-USERNAME">github.com/YOUR-USERNAME</a></div> -->
+        </div>
+        <div class="item">
+          <h3>This CV</h3>
+          <div class="sub">Hand-written HTML and CSS, with a separate print style</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Goals</h2>
+        <ul>
+          <li>Build a public portfolio of pentest write-ups.</li>
+          <li>Go deeper into Active Directory and web application security.</li>
+          <li>Keep learning on TryHackMe and Hack The Box.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="mono">// Yousef Mostafa Kamel | Student ID 235430 | ERU</footer>
+</div>
+</body>
+</html>
